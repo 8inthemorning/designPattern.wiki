@@ -1,0 +1,1 @@
+[싱글톤 참고 자료](https://blog.seotory.com/post/2016/03/java-singleton-pattern)
