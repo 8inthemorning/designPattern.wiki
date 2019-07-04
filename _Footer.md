@@ -7,7 +7,7 @@
 ## 9.4 옵서버 패턴
 행위패턴의 일종으로 한 객체의 상태 변화에 따라 다른 객체의 상태도 연동되도록 일대다 객체 의존 관계를 구성 하는 패턴
 데이터의 변경이 발생했을 경우 상대 클래스나 객체에 의존하지 않으면서 데이터 변경을 통보하고자 할 때 유용하다.
-![](https://i.stack.imgur.com/TeMye.png)
+
 * Observer : 데이터의 변경을 통보 받는 인터페이스 
 (Subject에서는 Observer 인터페이스의 update 메서드를 호출함으로써 ConcreteSubject의 데이터 변경을 ConcreteObserver에게 통보한다)
 * Subject  : ConcreteObserver 객체를 관리하는 요소
@@ -16,3 +16,6 @@
 (setState 메서드로 자신의 데이터인 subjectState를 변경하고 Subject의 notifyObservers 메서드를 호출해서 ConcreteObserver 객체에 변경을 통보한다.)
 * ConcreteObserver: ConcreteSubject의 변경을 통보받는 클래스
 (Observer 인터페이스의 update 메서드를 구현함으로써 변경을 통보받고 변경된 데이터는 ConcreteSubject의 getState 메서드를 호출함으로써 변경을 조회한다.)
+
+![](https://i.stack.imgur.com/TeMye.png)
+
