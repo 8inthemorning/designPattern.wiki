@@ -5,7 +5,7 @@
 * 기본 기능에 추가할 수 있는 많은 종류의 부가 기능에서 파생되는 다양한 조합을 동적으로 구현할 수 있는 패턴
 
 ## 데커레이터 패턴 구조 
-
+![데커레이터구조](https://gmlwjd9405.github.io/images/design-pattern-decorator/decorator-pattern.png)
 #### Component
 * 기본 기능을 뜻하는 ConcreteComponent와 추가 기능을 뜻하는 Decorator의 공통 기능을 정의
 * 클라이언트는 Component를 통해 실제 객체를 사용함
